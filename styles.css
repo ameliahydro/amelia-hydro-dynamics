@@ -819,7 +819,7 @@ h2 {
 
 .partner-cols {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     margin: clamp(34px, 6vh, 58px) 0 clamp(26px, 4vh, 40px);
     text-align: left;
 }
